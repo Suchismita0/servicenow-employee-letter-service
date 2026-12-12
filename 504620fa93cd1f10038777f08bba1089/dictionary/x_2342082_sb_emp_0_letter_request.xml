@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f41fe0fa93015f10038777f08bba1071" extends="task" label="Letter Request" max_length="40" name="x_2342082_sb_emp_0_letter_request" type="collection">
+        <element label="Addressee" max_length="200" name="addressee" type="string"/>
+        <element choice="1" label="Letter type" mandatory="true" max_length="40" name="letter_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Salary letter" sequence="1" value="salary_letter"/>
+                <element inactive_on_update="false" label="Employment letter" sequence="0" value="employment_letter"/>
+            </choice>
+        </element>
+        <element label="Requested for" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element label="Verification code" max_length="40" name="verification_code" read_only="true" read_only_option="strict_read_only" type="string"/>
+        <element label="Issued On" max_length="40" name="issued_on" read_only="true" read_only_option="strict_read_only" type="glide_date_time"/>
+        <element choice="1" label="Purpose" mandatory="true" max_length="40" name="purpose" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="4" value="other"/>
+                <element inactive_on_update="false" label="Visa" sequence="1" value="visa"/>
+                <element inactive_on_update="false" label="Bank loan" sequence="0" value="bank_loan"/>
+                <element inactive_on_update="false" label="Rental" sequence="2" value="rental"/>
+                <element inactive_on_update="false" label="Higher Studies" sequence="3" value="higher_studies"/>
+            </choice>
+        </element>
+    </element>
+</database>

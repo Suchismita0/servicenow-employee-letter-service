@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>abel.tuter</sys_created_by>
+        <sys_created_on>2026-12-13 15:52:51</sys_created_on>
+        <sys_id>dfee0d839341df10038777f08bba1084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ScopedGlideElement</sys_name>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name>sys_scope_privilege_dfee0d839341df10038777f08bba1084</sys_update_name>
+        <sys_updated_by>abel.tuter</sys_updated_by>
+        <sys_updated_on>2026-12-13 15:52:51</sys_updated_on>
+        <target_name>ScopedGlideElement</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>scriptable</target_type>
+    </sys_scope_privilege>
+</record_update>

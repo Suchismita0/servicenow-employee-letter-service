@@ -94,14 +94,14 @@ current.short_description = 'Letter request for ' + gs.getUserDisplayName();]]><
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-13 16:05:30</sys_created_on>
         <sys_id>554155c79341df10038777f08bba1003</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>16</sys_mod_count>
         <sys_name>Request an employment or Salary letter</sys_name>
         <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
         <sys_policy/>
         <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
         <sys_update_name>sc_cat_item_producer_554155c79341df10038777f08bba1003</sys_update_name>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-13 18:41:20</sys_updated_on>
+        <sys_updated_on>2026-12-14 10:33:46</sys_updated_on>
         <table_name>x_2342082_sb_emp_0_letter_request</table_name>
         <taxonomy_topic/>
         <template/>
@@ -109,7 +109,7 @@ current.short_description = 'Letter request for ' + gs.getUserDisplayName();]]><
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>13</version>
+        <version>16</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>

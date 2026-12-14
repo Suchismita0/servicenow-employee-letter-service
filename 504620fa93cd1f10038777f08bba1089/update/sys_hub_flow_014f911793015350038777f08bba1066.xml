@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1895000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Sends salary letter requests to the employee's manager for approval, closes rejected requests, and moves approved and employment letter requests to Work in Progress</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>letter_request_approval</internal_name>
+        <label_cache>[{"name":"trigger.current.letter_type","label":"Trigger - Record Created➛Letter Request Record➛Letter type","reference":"","reference_display":"Letter type","type":"choice","base_type":"choice","parent_table_name":"x_2342082_sb_emp_0_letter_request","column_name":"letter_type","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"reference":false,"selected":false,"image":"","rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_2342082_sb_emp_0_letter_request","dependent_values":[""],"dependent_values_map":{"":"Employment letter"}},"sequence":0.0,"used":false,"reference":false,"label":"Employment letter","selected":false,"image":"","rawLabel":"Employment letter","missing":false,"value":"employment_letter"},{"parameters":{"name":"x_2342082_sb_emp_0_letter_request","dependent_values":[""],"dependent_values_map":{"":"Salary letter"}},"sequence":1.0,"used":false,"reference":false,"label":"Salary letter","selected":false,"image":"","rawLabel":"Salary letter","missing":false,"value":"salary_letter"}],"usedInstances":{"fe310d99-fbc6-4596-b5f1-ad8783da0dc6":["condition"]}},{"name":"trigger.current","label":"Trigger - Record Created➛Letter Request Record","reference":"x_2342082_sb_emp_0_letter_request","reference_display":"Letter Request","type":"reference","base_type":"reference","usedInstances":{"5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5":["record"],"95239b7a-8b05-4630-a857-4ed38c79c684":["record"],"912dc06a-f5ef-459c-8239-02f1f8604d7b":["record"],"af554e23-72a6-499e-8de7-a8d9289b8271":["record"]},"attributes":{}},{"name":"trigger.current.requested_for.manager","label":"Trigger - Record Created➛Letter Request Record➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5":["approval_conditions"]}},{"name":"5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"b80e1ac2-1ede-4dfa-b276-0ef12194d775":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"trigger.current.requested_for.email","label":"Trigger - Record Created➛Letter Request Record➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"912dc06a-f5ef-459c-8239-02f1f8604d7b":["ah_to"]}}]</label_cache>
+        <master_snapshot>4886e55393415350038777f08bba1008</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Letter request approval</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>9086e55393415350038777f08bba1088</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:42:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>014f911793015350038777f08bba1066</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name>Letter request approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name>sys_hub_flow_014f911793015350038777f08bba1066</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>ac86295393415350038777f08bba106a</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=014f911793015350038777f08bba1066"/>
+    <sys_variable_value action="delete_multiple" query="document_key=014f911793015350038777f08bba1066"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2342082_sb_emp_0_letter_request">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9086e55393415350038777f08bba1088</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <table>x_2342082_sb_emp_0_letter_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>014f911793015350038777f08bba1066</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>d886e55393415350038777f08bba1089</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <trigger display_value="">9086e55393415350038777f08bba1088</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=014f911793015350038777f08bba1066^sys_idNOT INd886e55393415350038777f08bba1089"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=014f911793015350038777f08bba1066"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=014f911793015350038777f08bba1066^sys_idNOT IN894f911793015350038777f08bba106a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>014f911793015350038777f08bba1066</id>
+        <name>Letter request approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:42:43</sys_created_on>
+        <sys_id>894f911793015350038777f08bba106a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:42:43</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=894f911793015350038777f08bba106a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=014f911793015350038777f08bba1066^sys_idNOT INd35f951793015350038777f08bba104b,df5f151793015350038777f08bba1054"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Letter request approval">014f911793015350038777f08bba1066</model>
+        <model_id>014f911793015350038777f08bba1066</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_014f911793015350038777f08bba1066</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:43:09</sys_created_on>
+        <sys_id>d35f951793015350038777f08bba104b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d35f951793015350038777f08bba104b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Letter request approval">014f911793015350038777f08bba1066</model>
+        <model_id>014f911793015350038777f08bba1066</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_014f911793015350038777f08bba1066</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:43:09</sys_created_on>
+        <sys_id>df5f151793015350038777f08bba1054</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=df5f151793015350038777f08bba1054"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=014f911793015350038777f08bba1066"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=014f911793015350038777f08bba1066"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=014f911793015350038777f08bba1066^sys_idNOT INcf5f151793015350038777f08bba104a"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:43:08</sys_created_on>
+        <sys_id>cf5f151793015350038777f08bba104a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:18</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygcU6NsM7WgrdVstZXYfqk7kJNdgrXGYxEnLjvrf9zofEPJBoUCnfUHEduxzj4/Pvc79T50TF7h+rk+Iy0Hv6ExICAXhk+UCsFmqZkeQueqbE+ETGYRL/VyGMXR0GgbzCcwXnEgcTAmPsDEIfQj1c7OjJ4THcLeMrnycCd9Pp8nn1PNufH5yLLtrGQPLiVwHZ3MMh4NEGE4IP2KIJI71WYSrLP/OX7lO+7Xxqt+bMe6HIPTz+4eOviAhLiUVjJ+VLolxORtBazdZdEyh9KhHhhYYnm3almUY1qBrume2a1q+TcAwcFyVsUpUsoG4NSXwJEH44K/YqnEaAvFvBV+uRsxwSzL+ZsAX2b85eYrYf7jOwFBvUMD4PMj6Vo9OTlrW7M0C5sHtQrJAZC0Z4qwz4PFc3GSRKLqBkpjLgm5siSOcDxYKvIKTY6N3s+BxXCz4lYk0zryTBx7hqyciZcjcWEKkNoUyrjY4YykK4jBFP74c3Y4vnH8+T0Z/XI6d8eXdZHw1mlxe6M9pXM6PWM2YIcyxOFk4zyuNfGXA1VaKeO4imo4eeSFbyM+eZEmh0ufOWvmjQPgsZaWmfq/oijbVX0S/Tf6G0XoAvNKKxSH4fvlXXeZZ4+u0PSpjT7V9dkaID6RF2y4tabvMSQNo2UBPOe5tKs9b9pN51zB+kdBzo3utzueBD/xiPZ2OndMpKp+JRSwVb49EyMiRgUN83ykxqoYippeEn8X2/KLKw1jgC85qZ+paT2lb8XfN0FfP7/Gk3imTTUn/hAZGC6rSFXA4vc5XGMdCC3BH8Ufz4hCZklphivRqTqY5wTghB0+W1EG/ReWnP1kUMTEtBdGGIWWoBmG1OopOKwLOoEQHYnk4pg3UtySpcFuxg9d7QbG3qQ+YJqUuUMvoKxcwDdulptE3eoT6tmF4VskH6hBbscuKjE7sB/u5QZRKme+g1OoW5GEY5bO0k8ySTY0WdCgJ5aYzOg4080jQLAWtYp72Xu65km3WfLGp3m2hHbm6IH5C8A1/VxPd0T8pDx7RuA/3Tpd4/07DIBZ+1b3UEhoT2nqE9ltO5++n81EahLAdz+aI9+Sg600pZE3E8mTeaVPTHUIXDLRMG93S7Q2HrkcsSvtnfbDMineuwTUi/mCe+YI4kyZ1t/lno7CSJj3u4ZwHAKy56N4AD/fPXLiN7pn1fQyffJyBcBBq6HCW3s4rdjnlzIei77huUFs6WZ//YznCdR6UWp0Ohl7P7Pe9Pt6n0A9oF1xidq0eGfbP7EGv4gc1eNugywa23viWFS2jFFKLV3zLut7Xp4VTijoCKVUyO7gCEFg8p1OQbM1S2lX7paUOFITaTSA+Xa3HaXeA2TS9g5+oFNgFlNp27U1RuYGc1UoTRPIF2zeQqIK3hbN3d/erKCrZjPVEdz/oDnpDajf7FR02+dUaYjv4D1TJ7Hi+ktaT2lTS7Ho+ksZj1lqDvELiFRmVi5Mt1dOxSDGPTop1OlLsgyu24qy2XnhfA/YD5cO0XDliUlQQwAlo2esvAg07NFxTY1TLv5+Cr7lLTc4AGeZYqeP6mgJzqMlvyUF1ZCt9/1Jc2c2glhqxWctLt/eX9Sq6eYubO/h90uvZLZX6sHpzb4L5QhQfKAfufaaSpiO6NRHuN291zsZUWJL0pmJ2THJHjbo50x0WdWOueynqw7PYtu8ODSjeaX56+B8la27rziAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=014f911793015350038777f08bba1066^sys_idNOT IN4290255393cd1350038777f08bba1070,44f1615b93015350038777f08bba107c,b483eddb93015350038777f08bba10b0,e8c2299b93015350038777f08bba10a2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>fe310d99-fbc6-4596-b5f1-ad8783da0dc6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:48:31</sys_created_on>
+        <sys_id>4290255393cd1350038777f08bba1070</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:16:26</sys_updated_on>
+        <ui_id>5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K5WfKWsIpIG3alClWc3OSG1nXkoVGecGPGuSjO20ZRH/fW5i52OgZWGXPlSdl6q+19c593COHeduTURExuQiiPswGvXprEepR2kw5DTwYOZd+Bce45R0SMKWgDMV8FRFOH5gMi8C67VRYj4H1eW5UpCYzQazkdCZZKtvbhJG+ELICPNkfHffIRlTuJ4BRcbrrdShgCSbgcSp1xWibYRmlRXjKOX5EnGFogp+cpUTlzn7OMEMFhVwaIfAk4EkAsQRM6mhQ5YsiZhJ1YqMjcoxoIBFXxK5qmcsRGJsnwuQmf1vyZ60+AcheP2iIgZskTs26mHomLLheMIMu8FncJOrmrhUcNCWnAhilkvzoR2zE75kRqSJLTFsJqvqVObL5LOlhtQLtH6YXCMIyIqOix5sg/HNIn28rkBeiaTkxjUrU85kPWIGBTDLTQFnTUBCSfaSZZlI5mGm0gdRFiOUZXcucdCNZfqIz9RinnQZL3B3kV/WvcL4pAx/Y0oUTfyFy2DxpkP0Sn+QTOumFeQw/JEXSGxjroWwZMFSUNRxJTJziU95AId503Gyn/G9KuONqOxyjeqfwr436NOgH+pZCMsspKEEg3oOFfzIQZtdD3wq82fXdf44RxyAtXLErQO7hd35oRyGZe5XO5RlZ59twrmht98NLtLYwapnrxsC+obc4Bp883b4NyfAwPeG+Oci9miv36MB+EHAR5TxwPeHA69REyLAHphEoTONazeeOMG2fwCMSuSXDgcayuF4EaATvsYfJplvif6mCjrB948U/CH7f89/T5LPxe0W3zayw/jreKN43NdE4Cb7sVCU35/5IxpE51FMZ+eDwBueMw70HPzeEIaRz4c97xX8RHv7dusoeEausQDZfrGqEru2amWOs9cBqHbsdeVgvQTXmascPneqlPVbp8prmCyg9C257D29ZvG9soPW4fI9zVXyjBewp6JdHaJIwsdU/R0macHEjjVennicUw6AXDnlT4t52yjbrfwXn3i/ffKefDIY7hVd65W+3oV5mkSiQKxbbrF7N+hr+A7c6Mtk9fVu55redRcViMI4VV2UFcPsZnO/a6r/vd5x3juAhvrun8vS3Htpcc5r3gtdUdt9zdukSzoHDk7/NeCNGfC93ID4XtXFo0ZlUY4EMdP+HLCeEgt7SsZTkqQJTElnSopZYSGzMowzEFydKGPrjR3nirnyXmvY1EZspcuZmi8gQo2W0V8iYWkKFz/FN7gDGKl8OMnhbGIp2SWpun5VOC0rYucEvHETypX+uBXtk3D4Cifh4LcNT3HZCuvrCB5zuB+e0Jv3PwG7WRZ2oBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4290255393cd1350038777f08bba1070"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:54:23</sys_created_on>
+        <sys_id>44f1615b93015350038777f08bba107c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:16:26</sys_updated_on>
+        <ui_id>95239b7a-8b05-4630-a857-4ed38c79c684</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeR1hPKgiLIbFSGNxLQSHbHpVJZj34Al51HboTCIf5+bxAkRVH0sukCTFb7H1z7n5hzydCBSkCkZgfCD22DMoyCKQt8PJ6MgHkdxEIqIAQTEIxlLAXdq4LkWuN4yVVaFw8FquV6DHvJSa8js8YiokKZQbL9ym7DCN1IJxMn06dkjBdN4ngVNpocz6LOEFItB4dZly+icod0X1VrkvEyRF5VtceE6Zw4Z/Jwhgk0VncD3COwsZAKQSMKUAY+kLBPM5npPplaXWNDAxEOm9t2OjcxsI3QDqmh+pWxn5F/kMPKrjgRQI3fj6JbUjaopJzNm2SPewW2pu8nlkoNppiMgYaWyd/1as+GhsDLPmhbLYtV256pMs/tmNqQ7oPdmSoMkoKgUVxoagcnjJn9dtiTnMquH48SqnDPVrZhFB8SlregcCCiop52yopDZmhY638q6Gamkw7XCxTBR+SveaeQ6GzJe8R7ifNlwjvVZXV4xLSsRv/AYbD56xOzNnWLGnKTgDOlLWTFphDkJtJ5CPQJae6Jq5loW9gdetQVH/Og588c373mN356s1TvzFIAdDaNR6E9CamIKaUF9qsCitamGlxKMvYzDosYHyw7/Wjg+QbgNx+/aCG8LcPm4qC36vYP7BnDpuPmGdEyuKR1O0NXH46NQ+OG7f8A9T9U5ML1AGMss/Cl9PxKjS++foV9z/idYtc6fS1DCvEGztT1GVSEV2tA+s74DBysHdh+Hb/B/MPbr54pS8N98I57/Acewe1IiCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=44f1615b93015350038777f08bba107c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:01:16</sys_created_on>
+        <sys_id>b483eddb93015350038777f08bba10b0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:16:26</sys_updated_on>
+        <ui_id>af554e23-72a6-499e-8de7-a8d9289b8271</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeQ1ivKgiLIbFSGNxLQSHbHpVJZj34Al51HboTCIf5+bxAkRVH0sukCTFb7H1z7n5hzydCBSkCkZgfCD22DMoyCKQt8PJ6MgHkdxEIqIAQRkSDKWAu7UwHMtcL1lqqwKh4PVcr0G7fFSa8js8YiokKZQbL9ym7DCN1IJxMn06XlICqbxPAuaTA9n0GcJKRaDwq3LltE5Q7svqrXIeZkiLyrb4sJ1zhwy+DlDBJsqOoE/JLCzkAlAIglTBoYkZZlgNtd7MrW6xIIGJh4yte92bGRmG6EbUEXzK2U7I/8ih5FfdSSAGrkbR7ekblRNOZkxyx7xDm5L3U0ulxxMMx0BCSuVvevXmg0PhZV51rRYFqu2O1dlmt03syHdAb03UxokAUWluNLQCEweN/nrsiU5l1k9HCdW5ZypbsUsOiAubUXnQEBBPe2UFYXM1rTQ+VbWzUgl9dYKF16i8le808h15jFe8fZwvsybY31Wl1dMy0rELzwGm49DYvbmTjFjTlJwhvSlrJg0wpwEWk+hHgGtPVE1cy0L+wOv2oIjfhw688c373mN356s1TvzFIAdDaNR6E9CamIKaUF9qsCitamGlxKMvYzDosYHyw7/Wjg+QbgNx+/aCG8LcPm4qC36vYP7BnDpuPmGdEyuKR1O0NXH46NQ+OG7f8A9T9U5ML1AGMss/Cl9PxLhpffP0K85/xOsWufPJShh3qDZ2h6jqpAKbWifWd+Bg5UDu4/DN/g/GPv1c0Up+G++Ec//AJw0uTMiCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b483eddb93015350038777f08bba10b0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:57:59</sys_created_on>
+        <sys_id>e8c2299b93015350038777f08bba10a2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:16:26</sys_updated_on>
+        <ui_id>912dc06a-f5ef-459c-8239-02f1f8604d7b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2Y227bOBCGX4XQtVdVfIxz1yYItkDaLpqgi6IpBIqkbG4pUSWpJG7gd9+hSB1sp67deosEmzuLx3+G/zeU/Ok+4DQ4CYb0OBon6RBPokF/EEXH/ek0GUzT6HgyjY4IDXpBjjMGIxUjUtnnGyxK23B/bxSfzZgKSakUy81yCb2U60LgxQc/CFrInAsK/cHJp8+9oMAK1jNMBSf3a127ChI4YQKGXmE1Ywa9r4WtCzWLwj5TScoM5MW8brzwC5z5HvT6DHpgklUV9QJ2Z1hOGchJsdCsF2Q4p9hItWhaFMP0XS7ahjnPDSz5UmtJODZMIzNniGWYC3TLzRxh5ISFsNWciWLnwRm+0/wbRDLo231TBgkjNjCeE05BftBpjn3+oft1252eYYMvjSqJKVVzLJITpl3qKUtxKcxpt80NeFcYLnM3xeBE1LOlKLP8rct40CzQOfZSgxhW2ETazMDmkKX0ci5v39diz3lepdynUEiCRfOUXjKsyPycM2F9kZdZAmN7ATZgu6Q0ViY4SMCodp+4kmr3gpFMsOrcM1wUPJ/FhZI3vNoQ5GfhTMBDmAp5C/M1n+UhJjbWEI4ah+fQflY1f8CK28DfwDIwedkL9EKfCqx1Gz7kP/5aWvUuGaty7Oy4cqedTBQvzEvY6ob5YJc9T+PRdJv56bA1eWfNlsi7uD8Y9mFWrJOYZUUcxYIZYC1W7GvJtNnk86LqB4bq/v1o3UFwS6s1z8MBeFI32i66c9Fb1+E5PdqTU2dAj+kV4GZc+XCgIePleTS/P6DB8ThaxfE7GD4O/BqoduZvlbP/hiVwkY4dED62avOfYOxHZEXjcZKMk9Fk0Bp1SlI6SdIxnpBBa8xbqMcqw+pLXNXjDl5Hm/j4SrMfNDtoqaGBGi5KytDftahtOj1FiZRQFPN1hEDpi/Mquw1C/V+66pw1kZEIDlMs4M5qJNnG9kYzc2wQ10jDaYXoSiLuo+rM6KGFLFFWagPDDPSswNe5M3/zrg3tw8dLuzehbz170KFPohwcHvvR9vsJtzjheWzktrfb0N+hjMapVGFlsuUSbdaEPWbuVzd2CKa5bOVmZL48aFCXz9aqw2Xd6CvDYHtlcHfpZmFwiK5ektHjBeepcGGFC57xyhqO6MOjQre6i0UrhiKkg8oBvvp22Ly29unpppJ9rD38yUvv2dtP19tHW/9UYOMVRyWHNvcOu9fmfrXm7mRve4+e7f2/s/dou8HIiqV0mfzDiOlY/KMsFXJ/FCD/qgKvyBp+24GMbiKww4w9X21+HEGNyGWj/6GY9kFl/PyS84hIOTwWeKup0v5qpZV00WHiuoyiASmQ1fyH4fkiI0xJaRJIzJeqk14H124Yq3AA5+BZxYNjwH5aKqSxwGqxxkqI/oIvdM0QkbmB5Niv1gzBtwGizMDHgXa7vyjc8pv8eXW/a/f9WN4h7c1155K+cQqe4rnJxBrDf169uWgJnhzsshuPRoPxM8O/fNsVt7RPlSwKH9uBb7zP/wKJlBrnuBoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e8c2299b93015350038777f08bba10a2"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=014f911793015350038777f08bba1066"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=014f911793015350038777f08bba1066^sys_idNOT INe87169d793015350038777f08bba1080,ee8f99d393015350038777f08bba1040,f163a9db93015350038777f08bba1086"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bb76a55393415350038777f08bba109d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>fe310d99-fbc6-4596-b5f1-ad8783da0dc6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:52:14</sys_created_on>
+        <sys_id>e87169d793015350038777f08bba1080</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:18</sys_updated_on>
+        <ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HPjiHbcZrkMhQbCgzYVmAtusNWGLRMJ9pky5PkpFmQ/17KH2mwJlg39Lib9CiSj8988M5Tja0ba27VpTFiWXmLr/e+JyqH0XnnidxbeAWDIpzzkMfRNI4Yi2aTMJvGWRjlMSDEnu9VUCK95KrKhRWqSlvA99YgGxf4AmYk7Ejjd+QW8zcUyoWpJWzvzr/gKyFzjT2rGjTVtKi9xe63kN3WmErIUFKhG6tFtaT0l3IfEt8O5EcfWuT8VK4f4WbopHTuaIXM9/DBYpUjtS5AGvS9EqocrNLbA6IR8utKPgErUVkqR4VWKOvuVMKDEb+oS5QkLqVAmpZjFzxc017EDuYrJThe145qh1jIZJ/DlWzK6lM3kZMfC2ikHeQnpDFUD2tH3/HpyRU3K7X5PDS8ElU7ah+UioM83MCSIFlj0bhPhBJLKpSWUNckU1prtRZtMnEpg6WkS1BItaGmbvcC4I54QGpBcEX4uxa+Ay3cFB+pDCV3NDMwgqftnlI5q2mEfStL+rNxhLoB+1HSTg16YLgWtb2kPmvsWe/9fsnnkBRJyJLTizKZnliHo/3e7ZIshiS8mIxjvODjCTAYZ0CnGbCQzbKkmGMS0AykAsjUWLC4339rGIvzYeefm+K1yr6Gk14g0DMnnRbtjH2iP9jHfea/dg9j7L99ju0jTNrZoJ+tbf7P7rl3Fug6mG6DcuTCEJFbh70f/iQusKVVEPwY2ij9w43whO0fAftEmPKTBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3776a55393415350038777f08bba1099</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:43:55</sys_created_on>
+        <sys_id>ee8f99d393015350038777f08bba1040</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:18</sys_updated_on>
+        <ui_id>fe310d99-fbc6-4596-b5f1-ad8783da0dc6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V32vbMBD+V4KejfGPJqx5GWWjUNhWWEtftmLO8jkWkyVPkpNmIf/7TpadhjWlXdnj3qzvdHffd/oO75juXdc7e6svrBUrxZbf7iMmlMfoe8dExZasTqBOz3nK82yRZ0mSvTtLy0VeplmVA0LOIqagRbrJtaqEE1oVAxCxNcjeB67sTLgZzCxIMNuZROfQvKcLlbCdhO3dS/d4I2RlcGTYgaH6FGLL3R8ht+2wkFCipHI3zgi1ovTX6pgSP0xCZp8G5HmFvh/hduqkTeVppUnE8MGhqpBa1yAtRqwFVYHTZntADEJ1reQj0AjlqBwValB24auFByt+UZdsPvcpNZJajiF4OBbjKAPMGy04XneeakAclHLM4Vr2rfoSFPlHwBp66aZHIKS3VA87T9/zGcnVN43efJ0aXgo1SB2DUnOQhxM4GkjZO7T+iVBiS4WKFrqOxlR0Rq/FkExc2ngl6RDXUm+oqfdhDNwTj2laEF8S/nGA78AIr+IzlaHkQLMEK3gxeJbKOUMS9sNYip+9JxQEjlKKMA26YLkRnbugPmscWe+j0fDnMK/naTI/bZSzxQk7HHl9tyPpqxWamPeGJuXiYOPCW2W//94nSV4Fgxch8nQP3lTjX+zIK6Q/2ZHT43hmMbIXFsM/4F/vRZIk/xfjeDGELYLBR21D8zfvxb03d+hgg4Mq5MISkVuPXU3/Cx/YkhUEP4Y22vzwEh6x/W8RDk8heQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f776a55393415350038777f08bba10a3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Letter request approval">014f911793015350038777f08bba1066</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:00:47</sys_created_on>
+        <sys_id>f163a9db93015350038777f08bba1086</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:18</sys_updated_on>
+        <ui_id>610fef75-b229-4a1e-ac01-5f5d8b4839c2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=014f911793015350038777f08bba1066"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=014f911793015350038777f08bba1066"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_014f911793015350038777f08bba1066"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_014f911793015350038777f08bba1066</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:43:09</sys_created_on>
+        <sys_id>135f951793015350038777f08bba102d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:43:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_014f911793015350038777f08bba1066</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 11:43:09</sys_created_on>
+        <sys_id>275f951793015350038777f08bba1052</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:43:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_014f911793015350038777f08bba1066"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_014f911793015350038777f08bba1066"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Sends salary letter requests to the employee's manager for approval, closes rejected requests, and moves approved and employment letter requests to Work in Progress</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>letter_request_approval</internal_name>
+        <label_cache>[{"name":"trigger.current.letter_type","label":"Trigger - Record Created➛Letter Request Record➛Letter type","reference":"","reference_display":"Letter type","type":"choice","base_type":"choice","parent_table_name":"x_2342082_sb_emp_0_letter_request","column_name":"letter_type","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"reference":false,"selected":false,"image":"","rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_2342082_sb_emp_0_letter_request","dependent_values":[""],"dependent_values_map":{"":"Employment letter"}},"sequence":0.0,"used":false,"reference":false,"label":"Employment letter","selected":false,"image":"","rawLabel":"Employment letter","missing":false,"value":"employment_letter"},{"parameters":{"name":"x_2342082_sb_emp_0_letter_request","dependent_values":[""],"dependent_values_map":{"":"Salary letter"}},"sequence":1.0,"used":false,"reference":false,"label":"Salary letter","selected":false,"image":"","rawLabel":"Salary letter","missing":false,"value":"salary_letter"}],"usedInstances":{"fe310d99-fbc6-4596-b5f1-ad8783da0dc6":["condition"]}},{"name":"trigger.current","label":"Trigger - Record Created➛Letter Request Record","reference":"x_2342082_sb_emp_0_letter_request","reference_display":"Letter Request","type":"reference","base_type":"reference","usedInstances":{"5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5":["record"],"95239b7a-8b05-4630-a857-4ed38c79c684":["record"],"912dc06a-f5ef-459c-8239-02f1f8604d7b":["record"],"af554e23-72a6-499e-8de7-a8d9289b8271":["record"]},"attributes":{}},{"name":"trigger.current.requested_for.manager","label":"Trigger - Record Created➛Letter Request Record➛Requested for➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5":["approval_conditions"]}},{"name":"5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"b80e1ac2-1ede-4dfa-b276-0ef12194d775":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"trigger.current.requested_for.email","label":"Trigger - Record Created➛Letter Request Record➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"912dc06a-f5ef-459c-8239-02f1f8604d7b":["ah_to"]}}]</label_cache>
+        <master>true</master>
+        <name>Letter request approval</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Letter request approval">014f911793015350038777f08bba1066</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4886e55393415350038777f08bba1008</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:19</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=4886e55393415350038777f08bba1008"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4886e55393415350038777f08bba1008"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4886e55393415350038777f08bba1008"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4886e55393415350038777f08bba1008^sys_idNOT IN0886e55393415350038777f08bba1009"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4886e55393415350038777f08bba1008</id>
+        <name>Letter request approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:19</sys_created_on>
+        <sys_id>0886e55393415350038777f08bba1009</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:19</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=0886e55393415350038777f08bba1009"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4886e55393415350038777f08bba1008^sys_idNOT IN0c86e55393415350038777f08bba1023,4c86e55393415350038777f08bba1038"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Letter request approval">4886e55393415350038777f08bba1008</model>
+        <model_id>4886e55393415350038777f08bba1008</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4886e55393415350038777f08bba1008</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:19</sys_created_on>
+        <sys_id>0c86e55393415350038777f08bba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:19</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0c86e55393415350038777f08bba1023"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Letter request approval">4886e55393415350038777f08bba1008</model>
+        <model_id>4886e55393415350038777f08bba1008</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4886e55393415350038777f08bba1008</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>4c86e55393415350038777f08bba1038</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4c86e55393415350038777f08bba1038"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4886e55393415350038777f08bba1008"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4886e55393415350038777f08bba1008"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4886e55393415350038777f08bba1008^sys_idNOT IN4486e55393415350038777f08bba1057"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>4486e55393415350038777f08bba1057</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygcU6NsM7WgrdVstZXYfqk7kJNdgrXGYxEnLjvrf9zofEPJBoUCnfUHEduxzj4/Pvc79T50TF7h+rk+Iy0Hv6ExICAXhk+UCsFmqZkeQueqbE+ETGYRL/VyGMXR0GgbzCcwXnEgcTAmPsDEIfQj1c7OjJ4THcLeMrnycCd9Pp8nn1PNufH5yLLtrGQPLiVwHZ3MMh4NEGE4IP2KIJI71WYSrLP/OX7lO+7Xxqt+bMe6HIPTz+4eOviAhLiUVjJ+VLolxORtBazdZdEyh9KhHhhYYnm3almUY1qBrume2a1q+TcAwcFyVsUpUsoG4NSXwJEH44K/YqnEaAvFvBV+uRsxwSzL+ZsAX2b85eYrYf7jOwFBvUMD4PMj6Vo9OTlrW7M0C5sHtQrJAZC0Z4qwz4PFc3GSRKLqBkpjLgm5siSOcDxYKvIKTY6N3s+BxXCz4lYk0zryTBx7hqyciZcjcWEKkNoUyrjY4YykK4jBFP74c3Y4vnH8+T0Z/XI6d8eXdZHw1mlxe6M9pXM6PWM2YIcyxOFk4zyuNfGXA1VaKeO4imo4eeSFbyM+eZEmh0ufOWvmjQPgsZaWmfq/oijbVX0S/Tf6G0XoAvNKKxSH4fvlXXeZZ4+u0PSpjT7V9dkaID6RF2y4tabvMSQNo2UBPOe5tKs9b9pN51zB+kdBzo3utzueBD/xiPZ2OndMpKp+JRSwVb49EyMiRgUN83ykxqoYippeEn8X2/KLKw1jgC85qZ+paT2lb8XfN0FfP7/Gk3imTTUn/hAZGC6rSFXA4vc5XGMdCC3BH8Ufz4hCZklphivRqTqY5wTghB0+W1EG/ReWnP1kUMTEtBdGGIWWoBmG1OopOKwLOoEQHYnk4pg3UtySpcFuxg9d7QbG3qQ+YJqUuUMvoKxcwDdulptE3eoT6tmF4VskH6hBbscuKjE7sB/u5QZRKme+g1OoW5GEY5bO0k8ySTY0WdCgJ5aYzOg4080jQLAWtYp72Xu65km3WfLGp3m2hHbm6IH5C8A1/VxPd0T8pDx7RuA/3Tpd4/07DIBZ+1b3UEhoT2nqE9ltO5++n81EahLAdz+aI9+Sg600pZE3E8mTeaVPTHUIXDLRMG93S7Q2HrkcsSvtnfbDMineuwTUi/mCe+YI4kyZ1t/lno7CSJj3u4ZwHAKy56N4AD/fPXLiN7pn1fQyffJyBcBBq6HCW3s4rdjnlzIei77huUFs6WZ//YznCdR6UWp0Ohl7P7Pe9Pt6n0A9oF1xidq0eGfbP7EGv4gc1eNugywa23viWFS2jFFKLV3zLut7Xp4VTijoCKVUyO7gCEFg8p1OQbM1S2lX7paUOFITaTSA+Xa3HaXeA2TS9g5+oFNgFlNp27U1RuYGc1UoTRPIF2zeQqIK3hbN3d/erKCrZjPVEdz/oDnpDajf7FR02+dUaYjv4D1TJ7Hi+ktaT2lTS7Ho+ksZj1lqDvELiFRmVi5Mt1dOxSDGPTop1OlLsgyu24qy2XnhfA/YD5cO0XDliUlQQwAlo2esvAg07NFxTY1TLv5+Cr7lLTc4AGeZYqeP6mgJzqMlvyUF1ZCt9/1Jc2c2glhqxWctLt/eX9Sq6eYubO/h90uvZLZX6sHpzb4L5QhQfKAfufaaSpiO6NRHuN291zsZUWJL0pmJ2THJHjbo50x0WdWOueynqw7PYtu8ODSjeaX56+B8la27rziAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4886e55393415350038777f08bba1008^sys_idNOT IN0886e55393415350038777f08bba1054,0c86e55393415350038777f08bba1052,8086e55393415350038777f08bba1055,8486e55393415350038777f08bba1051"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>0886e55393415350038777f08bba1054</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>912dc06a-f5ef-459c-8239-02f1f8604d7b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2Y227bOBCGX4XQtVdVfIxz1yYItkDaLpqgi6IpBIqkbG4pUSWpJG7gd9+hSB1sp67deosEmzuLx3+G/zeU/Ok+4DQ4CYb0OBon6RBPokF/EEXH/ek0GUzT6HgyjY4IDXpBjjMGIxUjUtnnGyxK23B/bxSfzZgKSakUy81yCb2U60LgxQc/CFrInAsK/cHJp8+9oMAK1jNMBSf3a127ChI4YQKGXmE1Ywa9r4WtCzWLwj5TScoM5MW8brzwC5z5HvT6DHpgklUV9QJ2Z1hOGchJsdCsF2Q4p9hItWhaFMP0XS7ahjnPDSz5UmtJODZMIzNniGWYC3TLzRxh5ISFsNWciWLnwRm+0/wbRDLo231TBgkjNjCeE05BftBpjn3+oft1252eYYMvjSqJKVVzLJITpl3qKUtxKcxpt80NeFcYLnM3xeBE1LOlKLP8rct40CzQOfZSgxhW2ETazMDmkKX0ci5v39diz3lepdynUEiCRfOUXjKsyPycM2F9kZdZAmN7ATZgu6Q0ViY4SMCodp+4kmr3gpFMsOrcM1wUPJ/FhZI3vNoQ5GfhTMBDmAp5C/M1n+UhJjbWEI4ah+fQflY1f8CK28DfwDIwedkL9EKfCqx1Gz7kP/5aWvUuGaty7Oy4cqedTBQvzEvY6ob5YJc9T+PRdJv56bA1eWfNlsi7uD8Y9mFWrJOYZUUcxYIZYC1W7GvJtNnk86LqB4bq/v1o3UFwS6s1z8MBeFI32i66c9Fb1+E5PdqTU2dAj+kV4GZc+XCgIePleTS/P6DB8ThaxfE7GD4O/BqoduZvlbP/hiVwkY4dED62avOfYOxHZEXjcZKMk9Fk0Bp1SlI6SdIxnpBBa8xbqMcqw+pLXNXjDl5Hm/j4SrMfNDtoqaGBGi5KytDftahtOj1FiZRQFPN1hEDpi/Mquw1C/V+66pw1kZEIDlMs4M5qJNnG9kYzc2wQ10jDaYXoSiLuo+rM6KGFLFFWagPDDPSswNe5M3/zrg3tw8dLuzehbz170KFPohwcHvvR9vsJtzjheWzktrfb0N+hjMapVGFlsuUSbdaEPWbuVzd2CKa5bOVmZL48aFCXz9aqw2Xd6CvDYHtlcHfpZmFwiK5ektHjBeepcGGFC57xyhqO6MOjQre6i0UrhiKkg8oBvvp22Ly29unpppJ9rD38yUvv2dtP19tHW/9UYOMVRyWHNvcOu9fmfrXm7mRve4+e7f2/s/dou8HIiqV0mfzDiOlY/KMsFXJ/FCD/qgKvyBp+24GMbiKww4w9X21+HEGNyGWj/6GY9kFl/PyS84hIOTwWeKup0v5qpZV00WHiuoyiASmQ1fyH4fkiI0xJaRJIzJeqk14H124Yq3AA5+BZxYNjwH5aKqSxwGqxxkqI/oIvdM0QkbmB5Niv1gzBtwGizMDHgXa7vyjc8pv8eXW/a/f9WN4h7c1155K+cQqe4rnJxBrDf169uWgJnhzsshuPRoPxM8O/fNsVt7RPlSwKH9uBb7zP/wKJlBrnuBoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0886e55393415350038777f08bba1054"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>0c86e55393415350038777f08bba1052</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>95239b7a-8b05-4630-a857-4ed38c79c684</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeR1hPKgiLIbFSGNxLQSHbHpVJZj34Al51HboTCIf5+bxAkRVH0sukCTFb7H1z7n5hzydCBSkCkZgfCD22DMoyCKQt8PJ6MgHkdxEIqIAQTEIxlLAXdq4LkWuN4yVVaFw8FquV6DHvJSa8js8YiokKZQbL9ym7DCN1IJxMn06dkjBdN4ngVNpocz6LOEFItB4dZly+icod0X1VrkvEyRF5VtceE6Zw4Z/Jwhgk0VncD3COwsZAKQSMKUAY+kLBPM5npPplaXWNDAxEOm9t2OjcxsI3QDqmh+pWxn5F/kMPKrjgRQI3fj6JbUjaopJzNm2SPewW2pu8nlkoNppiMgYaWyd/1as+GhsDLPmhbLYtV256pMs/tmNqQ7oPdmSoMkoKgUVxoagcnjJn9dtiTnMquH48SqnDPVrZhFB8SlregcCCiop52yopDZmhY638q6Gamkw7XCxTBR+SveaeQ6GzJe8R7ifNlwjvVZXV4xLSsRv/AYbD56xOzNnWLGnKTgDOlLWTFphDkJtJ5CPQJae6Jq5loW9gdetQVH/Og588c373mN356s1TvzFIAdDaNR6E9CamIKaUF9qsCitamGlxKMvYzDosYHyw7/Wjg+QbgNx+/aCG8LcPm4qC36vYP7BnDpuPmGdEyuKR1O0NXH46NQ+OG7f8A9T9U5ML1AGMss/Cl9PxKjS++foV9z/idYtc6fS1DCvEGztT1GVSEV2tA+s74DBysHdh+Hb/B/MPbr54pS8N98I57/Acewe1IiCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0c86e55393415350038777f08bba1052"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>8086e55393415350038777f08bba1055</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>af554e23-72a6-499e-8de7-a8d9289b8271</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeQ1ivKgiLIbFSGNxLQSHbHpVJZj34Al51HboTCIf5+bxAkRVH0sukCTFb7H1z7n5hzydCBSkCkZgfCD22DMoyCKQt8PJ6MgHkdxEIqIAQRkSDKWAu7UwHMtcL1lqqwKh4PVcr0G7fFSa8js8YiokKZQbL9ym7DCN1IJxMn06XlICqbxPAuaTA9n0GcJKRaDwq3LltE5Q7svqrXIeZkiLyrb4sJ1zhwy+DlDBJsqOoE/JLCzkAlAIglTBoYkZZlgNtd7MrW6xIIGJh4yte92bGRmG6EbUEXzK2U7I/8ih5FfdSSAGrkbR7ekblRNOZkxyx7xDm5L3U0ulxxMMx0BCSuVvevXmg0PhZV51rRYFqu2O1dlmt03syHdAb03UxokAUWluNLQCEweN/nrsiU5l1k9HCdW5ZypbsUsOiAubUXnQEBBPe2UFYXM1rTQ+VbWzUgl9dYKF16i8le808h15jFe8fZwvsybY31Wl1dMy0rELzwGm49DYvbmTjFjTlJwhvSlrJg0wpwEWk+hHgGtPVE1cy0L+wOv2oIjfhw688c373mN356s1TvzFIAdDaNR6E9CamIKaUF9qsCitamGlxKMvYzDosYHyw7/Wjg+QbgNx+/aCG8LcPm4qC36vYP7BnDpuPmGdEyuKR1O0NXH46NQ+OG7f8A9T9U5ML1AGMss/Cl9PxLhpffP0K85/xOsWufPJShh3qDZ2h6jqpAKbWifWd+Bg5UDu4/DN/g/GPv1c0Up+G++Ec//AJw0uTMiCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8086e55393415350038777f08bba1055"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>fe310d99-fbc6-4596-b5f1-ad8783da0dc6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>8486e55393415350038777f08bba1051</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>5b3a5174-3e7c-4a0a-ba7c-8a0108b5f9e5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K5WfKWsIpIG3alClWc3OSG1nXkoVGecGPGuSjO20ZRH/fW5i52OgZWGXPlSdl6q+19c593COHeduTURExuQiiPswGvXprEepR2kw5DTwYOZd+Bce45R0SMKWgDMV8FRFOH5gMi8C67VRYj4H1eW5UpCYzQazkdCZZKtvbhJG+ELICPNkfHffIRlTuJ4BRcbrrdShgCSbgcSp1xWibYRmlRXjKOX5EnGFogp+cpUTlzn7OMEMFhVwaIfAk4EkAsQRM6mhQ5YsiZhJ1YqMjcoxoIBFXxK5qmcsRGJsnwuQmf1vyZ60+AcheP2iIgZskTs26mHomLLheMIMu8FncJOrmrhUcNCWnAhilkvzoR2zE75kRqSJLTFsJqvqVObL5LOlhtQLtH6YXCMIyIqOix5sg/HNIn28rkBeiaTkxjUrU85kPWIGBTDLTQFnTUBCSfaSZZlI5mGm0gdRFiOUZXcucdCNZfqIz9RinnQZL3B3kV/WvcL4pAx/Y0oUTfyFy2DxpkP0Sn+QTOumFeQw/JEXSGxjroWwZMFSUNRxJTJziU95AId503Gyn/G9KuONqOxyjeqfwr436NOgH+pZCMsspKEEg3oOFfzIQZtdD3wq82fXdf44RxyAtXLErQO7hd35oRyGZe5XO5RlZ59twrmht98NLtLYwapnrxsC+obc4Bp883b4NyfAwPeG+Oci9miv36MB+EHAR5TxwPeHA69REyLAHphEoTONazeeOMG2fwCMSuSXDgcayuF4EaATvsYfJplvif6mCjrB948U/CH7f89/T5LPxe0W3zayw/jreKN43NdE4Cb7sVCU35/5IxpE51FMZ+eDwBueMw70HPzeEIaRz4c97xX8RHv7dusoeEausQDZfrGqEru2amWOs9cBqHbsdeVgvQTXmascPneqlPVbp8prmCyg9C257D29ZvG9soPW4fI9zVXyjBewp6JdHaJIwsdU/R0macHEjjVennicUw6AXDnlT4t52yjbrfwXn3i/ffKefDIY7hVd65W+3oV5mkSiQKxbbrF7N+hr+A7c6Mtk9fVu55redRcViMI4VV2UFcPsZnO/a6r/vd5x3juAhvrun8vS3Htpcc5r3gtdUdt9zdukSzoHDk7/NeCNGfC93ID4XtXFo0ZlUY4EMdP+HLCeEgt7SsZTkqQJTElnSopZYSGzMowzEFydKGPrjR3nirnyXmvY1EZspcuZmi8gQo2W0V8iYWkKFz/FN7gDGKl8OMnhbGIp2SWpun5VOC0rYucEvHETypX+uBXtk3D4Cifh4LcNT3HZCuvrCB5zuB+e0Jv3PwG7WRZ2oBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8486e55393415350038777f08bba1051"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4886e55393415350038777f08bba1008"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4886e55393415350038777f08bba1008^sys_idNOT IN4886e55393415350038777f08bba104f,c086e55393415350038777f08bba104e,cc86e55393415350038777f08bba104b"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f776a55393415350038777f08bba10a3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>4886e55393415350038777f08bba104f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>610fef75-b229-4a1e-ac01-5f5d8b4839c2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bb76a55393415350038777f08bba109d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>fe310d99-fbc6-4596-b5f1-ad8783da0dc6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>c086e55393415350038777f08bba104e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>b80e1ac2-1ede-4dfa-b276-0ef12194d775</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5WfQ+QkDbS8TAiENIkNaSD2sKHoxrlpvTlxZjuUrup/5zofBQ3QqMbj3uxzfa/POfFRNky3rmmdvdYn1spFzY6/3QZM1h6j9YbJgh2zkkMZzUUkkvgwiTmPZ9MoP0zyKC4SQEhYwGqokE4KXRfSSV1nHRCwO1CtL3wFO5FuYvAHCofFByoV0jYK1jevnxBLqQqDA6sGDM10aNjx5o/SW1kqyFHR0dOR5uSiQ17n79aNx60zsl4M+4thytUIalN4VhEPGN47rAskPiUoiwGroC7AabPeIQahuKzVI7CUtaNxNGiJqulXFdxb+ZuujtPUt5RIYgX2xd02Gzzs4fIMHBCpVrjWDEfFUkuBtrepwBJa5U6fYv2By8aL7lsc5Grs1qqt6s+9N2w3YPxkhLSWSGDjNXsRg6LyaqlXX0aW57Lu/BmKSgtQux04cjFvneezYaiwokFZBU1D3maN0XeyayYuVbhQtAlLpVd0qX+vIQhPPCSLITwn/KyDb8BIr+ITjaHmnmYOVoqse9s0jmxCtg2YXdtTBdY+iiR3s1+tp9hLHsRlvT++RRjZuBO6+Q4HHdtgiMoc0jKNePryI5wevvDUnqRks0nzBNLoaHqQ4JE4mAKHgxxoNQMe8VmelnNMQ1JFvoDKrAOH2+33lvOkGJPzPFrvNXa/PL7Bimd5fNmefUIY/yWE/rvvnUHO+f8Q/nMIpc366AzausvfMYO3Pkj9nTuvhbRE7dpjH8e/mi+s6ZlJ8RRaafPTi3rEtg943m4sHwcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3776a55393415350038777f08bba1099</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Letter request approval">4886e55393415350038777f08bba1008</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>cc86e55393415350038777f08bba104b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <ui_id>fe310d99-fbc6-4596-b5f1-ad8783da0dc6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxthxE9a8jJJSKHQrrKUvWzHXspyIyZKnj6SeyX/flWUnoe1os+1xb9G5HzrnWId0RDnbOGvu1YUxfCXJ4utjRLj0GP7uCC/JglQJVOk5TWk2nWfTJJl+OEuLeVak0zIDBhmJiISaYSdVsuSWK5n3QEQ2IJwvXJsJtxOYGBCg24lg1jL9ERtKbhoB7cNbfXTNRanZwLABjfuxRBbds9J7GQsomMDW5Uh5ctMjv9di28bjxmouV8P5ZthyN4JKl55VmkSEPVkmS4Z8KhCGRaQGWYJVut0jmkF5K8UBWHNpcR0uWjPRhF81PBn+E6+ezmZ+pGIolrJQ3B/zwckAV5dgAUk5ap0eWulaccpMsKlkFThhl8dYaLhtvOgwYqEQ47QSrpafgzdkv2D8cIg4gyRY4zV7EYOi6m6ttl9Glldc9v4MRaEoiP0JLLpYOOv5dIQJVuOivIamQW/zRqsN74eRSx2vBB7iSqgtXurfbgzUE4/RYoivEL/s4QfQ3Kv4hGtwONAswHCa9+8c16FNjOwiYlqzFGDMQSS6m/9wnmKQPIjLgz9+hGre2Au8ecMGHbtoiM05zKpZmsxef4Rn81ee2lFiug7NWK2YjqnT6J2NQxhy/+x2u28uSbIyxCQPlZdp+qMdpyXtHSJfJO114afEa/pGvPwXPTldSZL8j9dfx4ubPIRi0NZf/g/T9egjEu7ce025QWr3Hrse/7t8ocVnxukxtFX6uxd1wHa/AENt+vwFBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4886e55393415350038777f08bba1008"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4886e55393415350038777f08bba1008"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_4886e55393415350038777f08bba1008"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4886e55393415350038777f08bba1008</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_id>0086e55393415350038777f08bba1040</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4886e55393415350038777f08bba1008</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:19</sys_created_on>
+        <sys_id>4486e55393415350038777f08bba1034</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4886e55393415350038777f08bba1008"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4886e55393415350038777f08bba1008"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>014f911793015350038777f08bba1066</sys_id>
+        <latest_snapshot>4886e55393415350038777f08bba1008</latest_snapshot>
+        <compiler_build>glide-brazil-08-25-2026__patch2m-11-05-2026_11-18-2026_1514.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=014f911793015350038777f08bba1066^sys_idNOT IN5c86e55393415350038777f08bba108a"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"5c86e55393415350038777f08bba108a","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>014f911793015350038777f08bba1066</plan_id>
+        <snapshot>faf6a59393415350038777f08bba10a3</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 12:14:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5c86e55393415350038777f08bba108a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 12:14:20</sys_updated_on>
+        <trigger display_value="">9086e55393415350038777f08bba1088</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=014f911793015350038777f08bba1066"/>
+</record_update>

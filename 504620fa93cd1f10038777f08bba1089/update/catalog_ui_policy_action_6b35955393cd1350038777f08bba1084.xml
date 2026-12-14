@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Request an employment or Salary letter">554155c79341df10038777f08bba1003</catalog_item>
+        <catalog_variable>IO:0b179d439381df10038777f08bba10d1</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 10:59:16</sys_created_on>
+        <sys_id>6b35955393cd1350038777f08bba1084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>addressee</sys_name>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_6b35955393cd1350038777f08bba1084</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 10:59:16</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Addressee mandatory for bank loan or visa.">e6c4191393cd1350038777f08bba10e9</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>addressee</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=6b35955393cd1350038777f08bba1084"/>
+</record_update>

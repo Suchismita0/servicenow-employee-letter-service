@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="DELETE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Validate record from table 'x_2342082_sb_emp_0_letter_request' matches the following condition:
+State = Closed Complete
+and Verification code is not empty
+With a failure timeout of 5 Seconds</description>
+        <display_name>Record Validation</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>4</order>
+        <step_config display_value="Record Validation">1f39a288df60220062fe6c7a4df2639d</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>9a954c7b93011750038777f08bba10d8</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Record Validation</sys_name>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name>sys_atf_step_9a954c7b93011750038777f08bba10d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 10:53:00</sys_updated_on>
+        <table>x_2342082_sb_emp_0_letter_request</table>
+        <test display_value="Employment letter is generated">b4c308b793011750038777f08bba107a</test>
+        <timeout>1970-01-01 00:00:05</timeout>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="DELETE" query="document_key=9a954c7b93011750038777f08bba10d8"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>9a954c7b93011750038777f08bba10d8</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>00e540bb93011750038777f08bba1021</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <value>x_2342082_sb_emp_0_letter_request</value>
+        <variable display_value="Table">6aad5a575360220002c6435723dc34b0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>9a954c7b93011750038777f08bba10d8</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>40e540bb93011750038777f08bba1020</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <value>record_validated</value>
+        <variable display_value="Assert type">67400008676003007ba405225685efa4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>9a954c7b93011750038777f08bba10d8</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>44e540bb93011750038777f08bba1021</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <value>state=3^verification_codeISNOTEMPTY^EQ</value>
+        <variable display_value="Field values">ff6e125353a0220002c6435723dc3442</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>9a954c7b93011750038777f08bba10d8</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>84e540bb93011750038777f08bba1020</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <value/>
+        <variable display_value="Record">52ed1e5b5360220002c6435723dc3421</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>9a954c7b93011750038777f08bba10d8</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>c8e540bb93011750038777f08bba1020</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Enforce security">cbddfa135320220002c6435723dc3415</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="DELETE" query="id=9a954c7b93011750038777f08bba10d8"/>
+    <sys_element_mapping action="DELETE">
+        <field>enforce_security</field>
+        <id>9a954c7b93011750038777f08bba10d8</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>48e540bb93011750038777f08bba101f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="DELETE">
+        <field>field_values</field>
+        <id>9a954c7b93011750038777f08bba10d8</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>8ce540bb93011750038777f08bba101f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="DELETE">
+        <field>record_id</field>
+        <id>9a954c7b93011750038777f08bba10d8</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 18:29:08</sys_created_on>
+        <sys_id>04e540bb93011750038777f08bba101f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 18:29:08</sys_updated_on>
+        <table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table>
+        <value>{{step['dfd4c43b93011750038777f08bba1076'].record_id}}</value>
+    </sys_element_mapping>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</application>
+        <file_path/>
+        <instance_id>f206c445ebc55f5cc040fddacad0cdf2</instance_id>
+        <instance_name>dev509677</instance_name>
+        <merge_base/>
+        <name>sys_atf_step_9a954c7b93011750038777f08bba10d8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step"><sys_atf_step action="INSERT_OR_UPDATE"><active>true</active><callable_outputs/><copied_from/><description>Validate record from table 'x_2342082_sb_emp_0_letter_request' matches the following condition:
+State = Closed Complete
+and Verification code is not empty
+With a failure timeout of 5 Seconds</description><display_name>Record Validation</display_name><inputs/><inputs/><mugshots_cache_json/><notes/><order>4</order><step_config display_value="Record Validation">1f39a288df60220062fe6c7a4df2639d</step_config><sys_class_name>sys_atf_step</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>9a954c7b93011750038777f08bba10d8</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Record Validation</sys_name><sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package><sys_policy/><sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope><sys_update_name>sys_atf_step_9a954c7b93011750038777f08bba10d8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 10:53:00</sys_updated_on><table>x_2342082_sb_emp_0_letter_request</table><test display_value="Employment letter is generated">b4c308b793011750038777f08bba107a</test><timeout>1970-01-01 00:00:05</timeout><warning_message/></sys_atf_step><sys_variable_value action="delete_multiple" query="document_key=9a954c7b93011750038777f08bba10d8"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>9a954c7b93011750038777f08bba10d8</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>00e540bb93011750038777f08bba1021</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><value>x_2342082_sb_emp_0_letter_request</value><variable display_value="Table">6aad5a575360220002c6435723dc34b0</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>9a954c7b93011750038777f08bba10d8</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>40e540bb93011750038777f08bba1020</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><value>record_validated</value><variable display_value="Assert type">67400008676003007ba405225685efa4</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>9a954c7b93011750038777f08bba10d8</document_key><order>300</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>44e540bb93011750038777f08bba1021</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><value>state=3^verification_codeISNOTEMPTY^EQ</value><variable display_value="Field values">ff6e125353a0220002c6435723dc3442</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>9a954c7b93011750038777f08bba10d8</document_key><order>200</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>84e540bb93011750038777f08bba1020</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><value/><variable display_value="Record">52ed1e5b5360220002c6435723dc3421</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>9a954c7b93011750038777f08bba10d8</document_key><order>10</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>c8e540bb93011750038777f08bba1020</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><value>1</value><variable display_value="Enforce security">cbddfa135320220002c6435723dc3415</variable></sys_variable_value><sys_element_mapping action="delete_multiple" query="id=9a954c7b93011750038777f08bba10d8"/><sys_element_mapping action="INSERT_OR_UPDATE"><field>enforce_security</field><id>9a954c7b93011750038777f08bba10d8</id><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>48e540bb93011750038777f08bba101f</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table><value/></sys_element_mapping><sys_element_mapping action="INSERT_OR_UPDATE"><field>field_values</field><id>9a954c7b93011750038777f08bba10d8</id><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>8ce540bb93011750038777f08bba101f</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table><value/></sys_element_mapping><sys_element_mapping action="INSERT_OR_UPDATE"><field>record_id</field><id>9a954c7b93011750038777f08bba10d8</id><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-15 18:29:08</sys_created_on><sys_id>04e540bb93011750038777f08bba101f</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 18:29:08</sys_updated_on><table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table><value>{{step['dfd4c43b93011750038777f08bba1076'].record_id}}</value></sys_element_mapping></record_update>]]></payload>
+        <payload_hash>1777548995</payload_hash>
+        <record_name>Record Validation</record_name>
+        <reverted_from/>
+        <source>05c8a4fa93cd1f10038777f08bba1089</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 10:53:00</sys_created_on>
+        <sys_id>d8176ff793895750038777f08bba1059</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a27e7becf50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 10:53:00</sys_updated_on>
+        <type>Test Step</type>
+        <update_guid>58176ff7568957505106edb42a881358</update_guid>
+        <update_guid_history>58176ff7568957505106edb42a881358:1777548995,88e5c8bb12011750fa0b28f24c391f7e:2128668228</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 10:57:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_step">sys_atf_step</sys_db_object>
+        <sys_id>03847fffdc0e445e9c68bfa7a2d5e624</sys_id>
+        <sys_metadata>9a954c7b93011750038777f08bba10d8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record Validation</sys_name>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_scope_delete display_value="">17f302d51c804963952e4849407a9941</sys_scope_delete>
+        <sys_update_name>sys_atf_step_9a954c7b93011750038777f08bba10d8</sys_update_name>
+        <sys_update_version display_value="sys_atf_step_9a954c7b93011750038777f08bba10d8">d8176ff793895750038777f08bba1059</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 10:57:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite_test">
+    <sys_atf_test_suite_test action="INSERT_OR_UPDATE">
+        <abort_on_failure>false</abort_on_failure>
+        <order>200</order>
+        <sys_class_name>sys_atf_test_suite_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 10:39:06</sys_created_on>
+        <sys_id>add3aff393495750038777f08bba1046</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>945688fb93011750038777f08bba1066</sys_name>
+        <sys_package display_value="SB Employee Verification Letter" source="x_2342082_sb_emp_0">504620fa93cd1f10038777f08bba1089</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SB Employee Verification Letter">504620fa93cd1f10038777f08bba1089</sys_scope>
+        <sys_update_name>sys_atf_test_suite_test_add3aff393495750038777f08bba1046</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 10:39:06</sys_updated_on>
+        <test display_value="Duplicate open request is blocked">945688fb93011750038777f08bba1066</test>
+        <test_suite display_value="Letter Request tests">5473cc7793011750038777f08bba1007</test_suite>
+    </sys_atf_test_suite_test>
+</record_update>
